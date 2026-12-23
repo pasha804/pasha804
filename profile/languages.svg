@@ -73,7 +73,7 @@
         </g>
         <g transform="translate(24, 224)">
           <text x="0" y="14" fill="#F8FAFC" class="mono" font-size="11" font-weight="700">Rust</text>
-          <text x="395" y="14" fill="#dea584" class="mono" font-size="11" font-weight="800" text-anchor="end">3.6%</text>
+          <text x="395" y="14" fill="#dea584" class="mono" font-size="11" font-weight="800" text-anchor="end">3.5%</text>
           <rect x="130" y="4" width="220" height="12" rx="6" fill="#0F121C" stroke="#1F2436" stroke-width="1" />
           <rect x="130" y="4" width="7" height="12" rx="6" fill="#dea584" />
         </g>
